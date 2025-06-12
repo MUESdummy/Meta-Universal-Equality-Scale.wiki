@@ -14,5 +14,8 @@ https://raw.githubusercontent.com/MUESdummy/Meta-Universal-Equality-Scale/refs/h
 Copy paste from the link above into ChatGTP. (please ignore dismiss that the link above states v8, it is in fact v9.2)
 
 
+
+
 Best,
+
 AlWaleed K. 
